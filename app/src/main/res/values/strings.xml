@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">AksesAsisten</string>
+
+    <!-- Judul Fitur -->
+    <string name="title_tts">Bicara Teks</string>
+    <string name="title_stt">Dengar Suara</string>
+    <string name="title_location">Lokasi Saya</string>
+    <string name="title_object">Deteksi Objek AI</string>
+    <string name="title_reminder">Pengingat Harian</string>
+    <string name="title_settings">Pengaturan</string>
+
+    <!-- Panduan Suara & Visual (Cara Penggunaan) -->
+    <string name="guide_tts">Fitur ini membantu Anda berbicara. Ketik apa saja di kotak teks lalu tekan tombol "Bicara", atau tekan tombol kata-kata cepat di bawah untuk langsung bersuara.</string>
+    <string name="guide_stt">Fitur ini mengubah ucapan suara orang lain menjadi tulisan teks besar di layar. Tekan tombol "Mulai Mendengar" lalu mintalah orang lain untuk berbicara dekat ponsel.</string>
+    <string name="guide_location">Fitur ini melacak posisi jalan Anda saat ini menggunakan GPS ponsel. Ketuk tombol besar di tengah layar untuk memicu ulang deteksi alamat posisi Anda.</string>
+    <string name="guide_object">Fitur ini mendeteksi benda di depan Anda menggunakan kamera. Arahkan kamera ke ruangan, AI akan menyebutkan benda apa yang terlihat melalui suara speaker ponsel Anda.</string>
+    <string name="guide_reminder">Fitur ini membantu mengingatkan aktivitas atau jadwal minum obat Anda. Ketika alarm berbunyi, ponsel Anda akan mengucapkan nama pengingat secara otomatis.</string>
+    <string name="guide_settings">Fitur ini menyesuaikan tampilan aplikasi dengan kebutuhan Anda. Anda dapat memperbesar huruf, mengubah tema warna kuning-hitam pekat, atau mengaktifkan getaran tombol.</string>
+
+    <!-- Label Umum -->
+    <string name="btn_guide">Dengar Petunjuk</string>
+    <string name="btn_back">Kembali</string>
+    <string name="btn_save">Simpan Pengaturan</string>
+    <string name="btn_speak">Bicara</string>
+    <string name="txt_loading">Menyiapkan suara...</string>
+</resources>

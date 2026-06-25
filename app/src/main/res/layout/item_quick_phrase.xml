@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="4dp">
+
+    <!-- Tombol Utama Frasa Cepat -->
+    <Button
+        android:id="@+id/btn_phrase"
+        android:layout_width="match_parent"
+        android:layout_height="90dp"
+        android:text="Minta Makan"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Tombol Hapus Kalimat Kustom (Hanya muncul jika kustom) -->
+    <ImageButton
+        android:id="@+id/btn_delete"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:background="@android:color/white"
+        android:src="@android:drawable/ic_menu_close_clear_cancel"
+        android:contentDescription="Hapus"
+        android:visibility="gone"
+        app:tint="#D32F2F"
+        app:layout_constraintTop_toTopOf="@id/btn_phrase"
+        app:layout_constraintEnd_toEndOf="@id/btn_phrase"
+        android:layout_marginTop="6dp"
+        android:layout_marginEnd="6dp"
+        android:elevation="4dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

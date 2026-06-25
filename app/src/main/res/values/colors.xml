@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Basic Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="grey_dark">#212121</color>
+    <color name="grey_light">#F5F5F5</color>
+    <color name="grey_medium">#9E9E9E</color>
+
+    <!-- Normal Accessibility Colors (Navy, Coral, Blue, Green) -->
+    <color name="normal_primary">#1A237E</color> <!-- Navy Blue -->
+    <color name="normal_primary_dark">#0D47A1</color>
+    <color name="normal_accent">#FF6D00</color> <!-- Bright Orange -->
+    <color name="normal_background">#F8F9FA</color>
+    <color name="normal_card_bg">#FFFFFF</color>
+    <color name="normal_text">#1C1B1F</color>
+
+    <!-- Category Colors for Dashboard Card Backgrounds -->
+    <color name="color_tts">#E8EAF6</color> <!-- Light Indigo -->
+    <color name="color_tts_icon">#3F51B5</color>
+    <color name="color_stt">#E0F2F1</color> <!-- Light Teal -->
+    <color name="color_stt_icon">#009688</color>
+    <color name="color_sos">#FFEBEE</color> <!-- Light Red -->
+    <color name="color_sos_icon">#E53935</color>
+    <color name="color_object">#FFF3E0</color> <!-- Light Orange -->
+    <color name="color_object_icon">#FB8C00</color>
+    <color name="color_reminder">#F3E5F5</color> <!-- Light Purple -->
+    <color name="color_reminder_icon">#8E24AA</color>
+    <color name="color_settings">#ECEFF1</color> <!-- Light Blue Grey -->
+    <color name="color_settings_icon">#546E7A</color>
+
+    <!-- High Contrast Colors (Yellow on Black / Black on Yellow) -->
+    <color name="hc_bg">#000000</color>
+    <color name="hc_text">#FFFF00</color> <!-- Bright Yellow text on Black -->
+    <color name="hc_button_bg">#222222</color>
+    <color name="hc_button_border">#FFFF00</color>
+    <color name="hc_accent">#00FFFF</color> <!-- Cyan -->
+    <color name="hc_card_bg">#111111</color>
+</resources>
